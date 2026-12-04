@@ -59,3 +59,7 @@ Follow [HUMAN_TASKS.md](HUMAN_TASKS.md) for the Git repository, Render API/datab
 For a local PostgreSQL restore exercise, back up a disposable synthetic database with `pg_dump -Fc`. Create a separate empty database with `createdb`, run `pg_restore --exit-on-error` into that database, then compare custody, audit and migration counts against the original. Use private database credentials, store archives in an access-restricted location, and keep the original database available during the exercise. For managed recovery, use the hosting dashboard or an isolated logical restore as your database plan permits. [Render PostgreSQL backups and recovery](https://render.com/docs/postgresql-backups)
 
 After submission and marking, remove the evaluation deployment and database from their dashboards. Retain required submission evidence until marking is complete.
+
+## Local walkthrough with Supabase PostgreSQL
+
+Follow the [Supabase setup guide](docs/supabase-local-setup.md) to run TraceGuard on your PC and create your first sign-in before publishing the repository.
