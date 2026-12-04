@@ -1,0 +1,67 @@
+{
+  "seed": 42,
+  "features": [
+    "quantity",
+    "share_of_opening_stock",
+    "dispatches_24h",
+    "minutes_since_batch_receipt",
+    "hour_sin",
+    "hour_cos",
+    "prior_route_share",
+    "reversals_24h",
+    "is_reversal"
+  ],
+  "contamination": 0.05,
+  "score_threshold": -0.6057890655276409,
+  "split": "First 70% of batches for training and final 30% for evaluation. Known injected events excluded from fit.",
+  "training_batches": 210,
+  "test_batches": 90,
+  "training_samples": 437,
+  "held_out_positive_labels": 18,
+  "quantity_baseline_threshold": 134.0,
+  "isolation_forest": {
+    "precision": 0.25,
+    "recall": 0.2222222222222222,
+    "f1": 0.23529411764705882,
+    "confusion_matrix": [
+      [
+        175,
+        12
+      ],
+      [
+        14,
+        4
+      ]
+    ],
+    "alert_rate": 0.07804878048780488,
+    "sample_size": 205,
+    "alerts": 16,
+    "false_positives": 12,
+    "false_negatives": 14
+  },
+  "quantity_baseline": {
+    "precision": 0.5,
+    "recall": 0.16666666666666666,
+    "f1": 0.25,
+    "confusion_matrix": [
+      [
+        184,
+        3
+      ],
+      [
+        15,
+        3
+      ]
+    ],
+    "alert_rate": 0.02926829268292683,
+    "sample_size": 205,
+    "alerts": 6,
+    "false_positives": 3,
+    "false_negatives": 15
+  },
+  "model_version": "iforest-1",
+  "dataset_version": "1",
+  "dataset_batches": 300,
+  "scikit_learn": "1.9.1",
+  "evaluation_scope": "Deliberately injected scenarios in synthetic Nairobi distributor data."
+}

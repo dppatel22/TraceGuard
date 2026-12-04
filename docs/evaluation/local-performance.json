@@ -1,0 +1,250 @@
+{
+  "environment": {
+    "os": "Windows",
+    "cpu_threads": 16,
+    "python": "3.12.14",
+    "machine": "AMD64",
+    "transport": "local loopback HTTP",
+    "database": "local PostgreSQL"
+  },
+  "scope": "Controlled prototype measurements from fixed synthetic datasets",
+  "generated_at": "2026-11-19T18:56:51.907707+00:00",
+  "runs": [
+    {
+      "products": 60,
+      "batches": 60,
+      "simulated_clients": 1,
+      "initial_trace_events": 6,
+      "workloads": {
+        "product_lookup": {
+          "requests": 40,
+          "duration_seconds": 8.559,
+          "median_ms": 204.412,
+          "p95_ms": 313.516,
+          "maximum_ms": 328.825,
+          "requests_per_second": 4.673,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "event_recording": {
+          "requests": 40,
+          "duration_seconds": 10.35,
+          "median_ms": 242.782,
+          "p95_ms": 356.346,
+          "maximum_ms": 448.507,
+          "requests_per_second": 3.865,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_forward": {
+          "requests": 40,
+          "duration_seconds": 9.753,
+          "median_ms": 230.58,
+          "p95_ms": 327.249,
+          "maximum_ms": 338.134,
+          "requests_per_second": 4.101,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_backward": {
+          "requests": 40,
+          "duration_seconds": 9.295,
+          "median_ms": 228.277,
+          "p95_ms": 324.785,
+          "maximum_ms": 338.785,
+          "requests_per_second": 4.303,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "scoring": {
+          "candidates": 43,
+          "new_scores": 43,
+          "new_alerts": 40,
+          "duration_seconds": 0.26,
+          "events_per_second": 165.124
+        }
+      }
+    },
+    {
+      "products": 60,
+      "batches": 60,
+      "simulated_clients": 4,
+      "initial_trace_events": 6,
+      "workloads": {
+        "product_lookup": {
+          "requests": 40,
+          "duration_seconds": 2.281,
+          "median_ms": 220.664,
+          "p95_ms": 259.624,
+          "maximum_ms": 317.91,
+          "requests_per_second": 17.538,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "event_recording": {
+          "requests": 40,
+          "duration_seconds": 2.302,
+          "median_ms": 233.139,
+          "p95_ms": 291.311,
+          "maximum_ms": 358.424,
+          "requests_per_second": 17.374,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_forward": {
+          "requests": 40,
+          "duration_seconds": 1.908,
+          "median_ms": 153.446,
+          "p95_ms": 256.067,
+          "maximum_ms": 315.443,
+          "requests_per_second": 20.966,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_backward": {
+          "requests": 40,
+          "duration_seconds": 1.907,
+          "median_ms": 173.838,
+          "p95_ms": 274.425,
+          "maximum_ms": 280.043,
+          "requests_per_second": 20.971,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "scoring": {
+          "candidates": 43,
+          "new_scores": 43,
+          "new_alerts": 40,
+          "duration_seconds": 0.099,
+          "events_per_second": 433.885
+        }
+      }
+    },
+    {
+      "products": 240,
+      "batches": 240,
+      "simulated_clients": 1,
+      "initial_trace_events": 6,
+      "workloads": {
+        "product_lookup": {
+          "requests": 40,
+          "duration_seconds": 8.749,
+          "median_ms": 209.15,
+          "p95_ms": 315.313,
+          "maximum_ms": 325.686,
+          "requests_per_second": 4.572,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "event_recording": {
+          "requests": 40,
+          "duration_seconds": 9.93,
+          "median_ms": 245.413,
+          "p95_ms": 344.887,
+          "maximum_ms": 350.075,
+          "requests_per_second": 4.028,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_forward": {
+          "requests": 40,
+          "duration_seconds": 9.829,
+          "median_ms": 234.494,
+          "p95_ms": 349.852,
+          "maximum_ms": 362.696,
+          "requests_per_second": 4.069,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_backward": {
+          "requests": 40,
+          "duration_seconds": 9.719,
+          "median_ms": 230.34,
+          "p95_ms": 324.923,
+          "maximum_ms": 333.661,
+          "requests_per_second": 4.116,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "scoring": {
+          "candidates": 43,
+          "new_scores": 43,
+          "new_alerts": 40,
+          "duration_seconds": 0.278,
+          "events_per_second": 154.535
+        }
+      }
+    },
+    {
+      "products": 240,
+      "batches": 240,
+      "simulated_clients": 4,
+      "initial_trace_events": 6,
+      "workloads": {
+        "product_lookup": {
+          "requests": 40,
+          "duration_seconds": 2.499,
+          "median_ms": 228.557,
+          "p95_ms": 289.345,
+          "maximum_ms": 329.704,
+          "requests_per_second": 16.008,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "event_recording": {
+          "requests": 40,
+          "duration_seconds": 2.476,
+          "median_ms": 220.192,
+          "p95_ms": 322.234,
+          "maximum_ms": 408.616,
+          "requests_per_second": 16.158,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_forward": {
+          "requests": 40,
+          "duration_seconds": 2.783,
+          "median_ms": 264.265,
+          "p95_ms": 346.84,
+          "maximum_ms": 348.564,
+          "requests_per_second": 14.373,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "trace_backward": {
+          "requests": 40,
+          "duration_seconds": 2.846,
+          "median_ms": 270.158,
+          "p95_ms": 351.031,
+          "maximum_ms": 460.521,
+          "requests_per_second": 14.057,
+          "errors": 0,
+          "error_rate": 0.0,
+          "error_statuses": []
+        },
+        "scoring": {
+          "candidates": 43,
+          "new_scores": 43,
+          "new_alerts": 40,
+          "duration_seconds": 0.146,
+          "events_per_second": 294.007
+        }
+      }
+    }
+  ]
+}

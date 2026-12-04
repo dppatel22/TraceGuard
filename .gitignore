@@ -1,0 +1,11 @@
+.traceguard-*/
+.traceguard-pg-password
+.traceguard-pg.log
+.env
+.env.local
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+evaluation-data/

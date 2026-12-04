@@ -1,0 +1,58 @@
+{
+  "browser": "Microsoft Edge",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Automated local task walkthrough using synthetic accounts",
+  "steps": [
+    {
+      "task": "Warehouse sign-in",
+      "elapsed_ms": 1745,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Create batch and open serials",
+      "elapsed_ms": 455,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Create serialized pack label",
+      "elapsed_ms": 716,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Record dispatch",
+      "elapsed_ms": 677,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Record matching receipt",
+      "elapsed_ms": 548,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Record linked reversal",
+      "elapsed_ms": 763,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Quality sign-in and run backward trace",
+      "elapsed_ms": 1189,
+      "errors": 0,
+      "completed": true
+    },
+    {
+      "task": "Open serial-specific quarantine and close it",
+      "elapsed_ms": 1939,
+      "errors": 0,
+      "completed": true
+    }
+  ]
+}
