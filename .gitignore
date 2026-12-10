@@ -2,7 +2,8 @@
 .traceguard-pg-password
 .traceguard-pg.log
 .env
-.env.local
+.env.*
+!.env.example
 .venv/
 __pycache__/
 .pytest_cache/
